@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "evm-calldata-golf"
-abstract: "Minimize ABI-like payloads and compare their byte economics across chains."
+abstract: "Static browser tool that hex-encodes your text as 0x calldata inside a SHA-256 hashed JSON record, and measures it against Solana's 4,096-byte v1 limit. It does not minimize ABI payloads or compare EVM gas. Runs locally."
 repository-code: "https://github.com/nirholas/evm-calldata-golf"
-url: "https://three.ws"
+url: "https://nirholas.github.io/evm-calldata-golf/"
 authors:
   - name: three.ws
     website: "https://three.ws"

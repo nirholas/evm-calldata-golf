@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Minimize ABI-like payloads and compare their byte economics across chains.
+Write your text as `0x` hex calldata inside a hashed JSON record and show how its size compares with the 4,096-byte Solana transaction v1 limit. It does not minimize payloads, encode ABI or compare EVM gas.
 
 ## User flow
 
